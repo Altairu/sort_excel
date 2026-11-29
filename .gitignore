@@ -19,3 +19,6 @@ sort_excel_server.exe
 data.db*
 /exports/
 /backups/
+
+# サンプルデータ（ローカル専用）
+Sample data/
